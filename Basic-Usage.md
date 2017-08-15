@@ -15,6 +15,7 @@ new FancyShowCaseView.Builder(this)
         .title("Rounded Rectangle Focus")
         .showOnce("fancy2")
         .focusShape(FocusShape.ROUNDED_RECTANGLE)
+        .roundRectRadius(90)
         .build()
         .show();
 ```
