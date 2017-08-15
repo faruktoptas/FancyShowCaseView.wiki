@@ -65,3 +65,23 @@ new FancyShowCaseView.Builder(this)
     .build()
     .show();
 ```
+
+### Dismiss/Skip listener
+```java
+new FancyShowCaseView.Builder(this)
+    .focusOn(view)
+    .title("Focus on View")
+    .dismissListener(new DismissListener() {
+        @Override
+        public void onDismiss(String id) {
+            // FancyShowCaseView is dismissed by user
+        }
+
+        @Override
+        public void onSkipped(String id) {
+            // Skipped because it was setup to shown only once and shown before
+        }
+    })
+    .build()
+    .show();
+```
