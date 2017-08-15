@@ -85,3 +85,32 @@ new FancyShowCaseView.Builder(this)
     .build()
     .show();
 ```
+
+### Circular focus to a specific position
+```java
+new FancyShowCaseView.Builder(this)
+    .title("Focus on larger view")
+    .focusRectAtPosition(260, 85,  480, 80)
+    .roundRectRadius(60)
+    .build()
+    .show();
+```
+
+### Rounded rectangle focus to a specific position
+```java
+new FancyShowCaseView.Builder(this)
+    .title("Focus on larger view")
+    .focusCircleAtPosition(400, 400, 100)
+    .build()
+    .show();
+```
+
+### Disabling focus animation
+```java
+new FancyShowCaseView.Builder(this)
+    .focusOn(view)
+    .title("Focus on View")
+    .disableFocusAnimation()
+    .build()
+    .show();
+```
