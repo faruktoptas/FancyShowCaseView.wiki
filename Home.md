@@ -18,4 +18,4 @@ dependencies {
 }
 ```
 
-NOTE: If your root view has android:fitsSystemWindows="true",  fitSystemWindows(true) MUST be added to builder parameters.
+NOTE: `.fitSystemWindows(true)` MUST be added to builder parameters if your root view has `android:fitsSystemWindows="true"`
